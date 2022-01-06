@@ -1,13 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
-<body>
-<style type="text/css">
-{
-  background-color: black;
-  color: lime;
-}
-</style>
+</head>
+
+<body style="bg:black", "color:lime">
 
 <ul>
   <li><a href="https://github.com/D34D9001/R4ND0M_73571NG/wiki">Home</a></li>
