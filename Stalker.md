@@ -20,6 +20,7 @@ The developer intends for this program to be used as a learning
 tool to demonstrate how easily one could find personal Information
 about another online.
 
+---
 [USAGE]:
 
 `$ ./stalker -fast`       <-- Stalker will search it's top 5 DBs.  
@@ -28,14 +29,15 @@ about another online.
 `$ ./stalker -social`     <-- Stalker will only check social media.
 `$ ./stalker -arrest`     <-- Stalker will check for arrest records.
 `$ ./stalker -h/--help`   <-- Display help.  
-=======================================================================
 
+---
 - [LEGAL]: By using this program you agree that you and
   only you [the user] are responsible for your actions and your use of
   this program and that the developer is in no way accountable or
   responsible for any activities, illegal or otherwise, partaken in
   by the user.  
 
+---
 - [LICENSE]: MIT License
   Copyright (c) 2022 D34D9001
 
