@@ -2,7 +2,7 @@
 <html>
 <head>
 <body>
-<style>
+<style type="text/css">
 {
   background-color: black;
   color: lime;
