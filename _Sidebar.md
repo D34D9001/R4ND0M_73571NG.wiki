@@ -2,7 +2,7 @@
   <li>Home</li>
   <li>Cpp
     <ul>
-      <li>Cpp:Stalker</li>
+      <li>Stalker</li>
     </ul>
 </li>
 </ul>
