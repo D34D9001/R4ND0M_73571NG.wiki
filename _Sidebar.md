@@ -3,7 +3,7 @@
 <head>
 </head>
 
-<body style="bg:black", "color:lime">
+<body>
 
 <ul>
   <li><a href="https://github.com/D34D9001/R4ND0M_73571NG/wiki">Home</a></li>
