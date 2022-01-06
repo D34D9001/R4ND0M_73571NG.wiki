@@ -1,8 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: black;
+  color: lime;
+}
+
 <ul>
   <li><a href="https://github.com/D34D9001/R4ND0M_73571NG/wiki">Home</a></li>
-  <li>Cpp
+  <li><a href="https://github.com/D34D9001/R4ND0M_73571NG/wiki/Cpp">Cpp</a>
     <ul>
-      <li>Stalker</li>
+      <li><a href="https://github.com/D34D9001/R4ND0M_73571NG/wiki/Stalker">Stalker</a></li>
     </ul>
 </li>
 </ul>
